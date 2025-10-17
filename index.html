@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[IT5-Lesson1.3] Đánh giá và Trách nhiệm của Nhà quản trị</title>
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Thiết lập cấu hình Tailwind và Font Inter -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#4F46E5', // Indigo 600
+                        'secondary': '#10B981', // Emerald 500
+                        'background': '#F9FAFB', // Gray 50
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Đảm bảo sử dụng font Inter */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+    </style>
+</head>
+<body class="bg-background min-h-screen p-4 sm:p-8 font-sans">
+
+    <div id="app" class="max-w-4xl mx-auto bg-white shadow-2xl rounded-xl overflow-hidden">
+        <!-- Header -->
+        <header class="p-6 sm:p-8 bg-primary text-white">
+            <p class="text-sm opacity-80 mb-1">Môn Tin học | Chương [IT5-Unit1] Nhà quản trị dự án AI</p>
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+                [IT5-Lesson1.3] Đánh giá và Trách nhiệm của Nhà quản trị
+            </h1>
+            <div class="mt-2 text-sm opacity-90">
+                Lớp 5, Vinschool Grand Park | GV: Nguyễn Thị Ân
+            </div>
+            <!-- BÁO CÁO TRẠNG THÁI MOCK -->
+            <div class="mt-4 p-2 bg-yellow-400 text-yellow-900 rounded-lg text-xs font-semibold">
+                ⚠️ LƯU Ý: Các tính năng AI đang chạy ở chế độ GIẢ LẬP (MOCK) do hạn chế API. Kết quả sẽ được định sẵn để phục vụ hoạt động giảng dạy.
+            </div>
+        </header>
+
+        <!-- Tabs Navigation -->
+        <nav class="border-b border-gray-200">
+            <div class="flex">
+                <button id="tab-3-btn" class="tab-button px-4 py-3 sm:px-6 text-sm sm:text-base font-medium text-center border-b-2 transition-colors duration-300" data-tab="tab-3">
+                    Tiết 3: Đánh giá & Trích dẫn AI
+                </button>
+                <button id="tab-4-btn" class="tab-button px-4 py-3 sm:px-6 text-sm sm:text-base font-medium text-center border-b-2 transition-colors duration-300" data-tab="tab-4">
+                    Tiết 4: Đạo đức & Trách nhiệm AI
+                </button>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="p-4 sm:p-8">
+            <!-- Tab 3 Content: Citing AI (Feature 1: Citation Generator) -->
+            <div id="tab-3" class="tab-content" style="display: none;">
+                <h2 class="text-xl sm:text-2xl font-bold text-gray-800 mb-4 border-l-4 border-primary pl-3">Tiết 3: Khi nào cần Trích dẫn AI?</h2>
+                
+                <!-- Learning Objectives for Tiết 3 -->
+                <div class="mb-6 p-4 rounded-lg bg-yellow-50 border-l-4 border-yellow-500 shadow-sm">
+                    <p class="font-bold text-yellow-800 mb-1 flex items-center">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5s3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18s-3.332.477-4.5 1.253"></path></svg>
+                        Mục tiêu bài học (MTB 1.3.c)
+                    </p>
+                    <p class="text-sm text-yellow-700">
+                        Đánh giá được khi nào cần trích dẫn AI dựa trên vai trò của công cụ trong việc tạo ra sản phẩm cuối cùng.
+                    </p>
+                </div>
+                
+                <p class="text-gray-600 mb-6">
+                    Mọi sản phẩm có sự tham gia của AI dù nhỏ nhất đều cần ghi chú. Ghi chú thể hiện sự trung thực và hiểu rõ cách làm việc với công cụ AI.
+                </p>
+
+                <div class="space-y-6">
+                    <!-- Table: Mức độ tham gia và Cách trích dẫn -->
+                    <h3 class="text-lg font-semibold text-gray-700">Bảng phân tích Mức độ tham gia của AI</h3>
+                    <div class="overflow-x-auto shadow-lg rounded-lg border border-gray-100">
+                        <table class="min-w-full divide-y divide-gray-200">
+                            <thead class="bg-gray-50">
+                                <tr>
+                                    <th class="px-3 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Tình huống</th>
+                                    <th class="px-3 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Vai trò AI</th>
+                                    <th class="px-3 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Mức độ</th>
+                                    <th class="px-3 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Cách trích dẫn</th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200">
+                                <!-- Tình huống 1 -->
+                                <tr>
+                                    <td class="p-3 text-sm font-medium text-gray-900">Thiết kế giải pháp “Giảm rác thải nhựa"</td>
+                                    <td class="p-3 text-sm text-gray-700">Gợi ý ý tưởng</td>
+                                    <td class="p-3 text-sm text-secondary font-semibold">Thấp</td>
+                                    <td class="p-3 text-sm text-gray-700">Ghi chú nhẹ: “Có tham khảo gợi ý từ ChatGPT.”</td>
+                                </tr>
+                                <!-- Tình huống 2 -->
+                                <tr>
+                                    <td class="p-3 text-sm font-medium text-gray-900">Hỗ trợ chỉnh sửa, làm đẹp cho thiết kế</td>
+                                    <td class="p-3 text-sm text-gray-700">Chỉnh màu, lọc hiệu ứng</td>
+                                    <td class="p-3 text-sm text-yellow-600 font-semibold">Trung bình</td>
+                                    <td class="p-3 text-sm text-gray-700">Ghi rõ: “Tranh có sử dụng AI hỗ trợ chỉnh màu.”</td>
+                                </tr>
+                                <!-- Tình huống 3 -->
+                                <tr>
+                                    <td class="p-3 text-sm font-medium text-gray-900">Tạo nội dung chính (Video, Bài viết)</td>
+                                    <td class="p-3 text-sm text-gray-700">Tạo nội dung cốt lõi</td>
+                                    <td class="p-3 text-sm text-red-600 font-semibold">Cao</td>
+                                    <td class="p-3 text-sm text-gray-700">Trích dẫn đầy đủ: “Video được tạo bởi AI, có chỉnh sửa của HS.”</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- LLM Feature 1: Citation Generator (MOCK) -->
+                    <div class="bg-indigo-50/20 p-6 rounded-xl border border-indigo-200 mt-6">
+                        <h3 class="text-xl font-bold text-indigo-800 mb-3 flex items-center">
+                            <span class="mr-2">✨</span> Công Cụ Gợi Ý Trích Dẫn AI (GIẢ LẬP)
+                        </h3>
+                        <p class="text-sm text-gray-700 mb-4">Mô tả vai trò của AI trong sản phẩm của em (ví dụ: "AI gợi ý 3 ý tưởng chính", "AI hỗ trợ vẽ tranh và chỉnh màu").</p>
+                        
+                        <textarea id="citation-input" class="w-full p-3 border border-indigo-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 text-sm mb-3" rows="3" placeholder="Ví dụ: AI tạo toàn bộ video tuyên truyền, em chỉ thêm nhạc nền."></textarea>
+                        
+                        <button id="generate-citation-btn" class="w-full bg-primary hover:bg-indigo-700 text-white font-semibold py-2 px-4 rounded-lg transition duration-300 shadow-md flex items-center justify-center">
+                            <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-white hidden" id="citation-loading-spinner" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                            </svg>
+                            <span id="citation-button-text">✨ Gợi ý Cách Trích Dẫn AI</span>
+                        </button>
+                        
+                        <div id="citation-result-box" class="mt-4 p-4 border border-green-300 bg-green-50 rounded-lg text-green-800 hidden">
+                            <p class="font-bold">Gợi ý từ AI (MOCK):</p>
+                            <p id="citation-result-text" class="text-sm mt-1"></p>
+                        </div>
+                        <div id="citation-error-box" class="mt-4 p-3 border border-red-300 bg-red-50 rounded-lg text-red-800 hidden">
+                            <p class="font-bold">Lỗi:</p>
+                            <p id="citation-error-text" class="text-sm mt-1">Không thể kết nối đến AI. Vui lòng thử lại.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 4 Content: AI Ethics (Feature 2: Ethical Impact Analyzer) -->
+            <div id="tab-4" class="tab-content" style="display: none;">
+                <h2 class="text-xl sm:text-2xl font-bold text-gray-800 mb-4 border-l-4 border-primary pl-3">Tiết 4: Đạo đức & Trách nhiệm AI</h2>
+                
+                <!-- Learning Objectives for Tiết 4 -->
+                <div class="mb-6 p-4 rounded-lg bg-yellow-50 border-l-4 border-yellow-500 shadow-sm">
+                    <p class="font-bold text-yellow-800 mb-1 flex items-center">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5s3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18s-3.332.477-4.5 1.253"></path></svg>
+                        Mục tiêu bài học (MTB 1.3.d)
+                    </p>
+                    <p class="text-sm text-yellow-700">
+                        Phân tích được cách các khái niệm đạo đức được áp dụng và các tác động đến một ngành công nghiệp cụ thể trong dự án của mình.
+                    </p>
+                </div>
+
+                <p class="text-gray-600 mb-6">
+                    AI tác động đến hầu hết các ngành nghề, mang lại lợi ích nhưng cũng đặt ra những thách thức về mặt đạo đức.
+                </p>
+
+                <!-- Ethical Concepts List -->
+                <h3 class="text-lg font-bold text-gray-800 mb-4 border-l-4 border-secondary pl-3">4 Khái niệm Đạo đức cơ bản trong AI</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                    <div class="bg-primary/10 p-4 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg text-primary">1. Công bằng (Fairness)</h3>
+                        <p class="text-sm text-gray-700 mt-1">AI phải hoạt động khách quan, không thiên vị và không tạo ra sự phân biệt đối xử.</p>
+                    </div>
+                    <div class="bg-primary/10 p-4 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg text-primary">2. Quyền riêng tư (Privacy)</h3>
+                        <p class="text-sm text-gray-700 mt-1">AI cần bảo vệ dữ liệu cá nhân thu thập được, đảm bảo dữ liệu được dùng đúng mục đích và bảo mật.</p>
+                    </div>
+                    <div class="bg-primary/10 p-4 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg text-primary">3. Trách nhiệm (Accountability)</h3>
+                        <p class="text-sm text-gray-700 mt-1">Khi AI gây ra lỗi, cần xác định rõ ràng ai là người chịu trách nhiệm (người thiết kế, người dùng, hay dữ liệu).</p>
+                    </div>
+                    <div class="bg-primary/10 p-4 rounded-lg shadow-md">
+                        <h3 class="font-bold text-lg text-primary">4. Minh bạch (Transparency)</h3>
+                        <p class="text-sm text-gray-700 mt-1">Cần có khả năng giải thích được cách thức AI đưa ra quyết định hoặc kết quả.</p>
+                    </div>
+                </div>
+
+                <!-- LLM Feature 2: Ethical Impact Analyzer (MOCK) -->
+                <div class="bg-secondary/10 p-6 rounded-xl border border-secondary-200 mt-6">
+                    <h3 class="text-xl font-bold text-secondary-800 mb-3 flex items-center">
+                        <span class="mr-2">✨</span> Phân Tích Tác Động Đạo đức Ngành (GIẢ LẬP)
+                    </h3>
+                    <p class="text-sm text-gray-700 mb-4">Dựa trên **giải pháp thiết kế nhóm** của em về chủ đề "Giảm rác thải nhựa", hãy chọn một Ngành và Khái niệm Đạo đức để tạo ra Tình huống Thử thách thực tế liên quan đến dự án của nhóm.</p>
+                    
+                    <div class="grid grid-cols-2 gap-4 mb-3">
+                        <!-- Input 1: Industry -->
+                        <select id="industry-select" class="w-full p-3 border border-secondary-300 rounded-lg focus:ring-secondary-500 focus:border-secondary-500 text-sm">
+                            <option value="" disabled selected>Chọn Ngành công nghiệp</option>
+                            <option value="Môi trường (Phát hiện và Thu gom Rác)">Môi trường (Phát hiện và Thu gom Rác)</option>
+                            <option value="Sản xuất & Công nghiệp (Tái chế nhựa)">Sản xuất & Công nghiệp (Tái chế nhựa)</option>
+                            <option value="Giáo dục (Dạy học sinh tái chế)">Giáo dục (Dạy học sinh tái chế)</option>
+                            <option value="Bán lẻ & Dịch vụ (Giới thiệu sản phẩm thay thế nhựa)">Bán lẻ & Dịch vụ (Sản phẩm thay thế nhựa)</option>
+                            <option value="Chính sách & Cộng đồng (Quản lý và Phân loại rác)">Chính sách & Cộng đồng (Quản lý rác)</option>
+                        </select>
+                        
+                        <!-- Input 2: Ethical Concept -->
+                        <select id="concept-select" class="w-full p-3 border border-secondary-300 rounded-lg focus:ring-secondary-500 focus:border-secondary-500 text-sm">
+                            <option value="" disabled selected>Chọn Khái niệm Đạo đức</option>
+                            <option value="Công bằng (Fairness)">Công bằng</option>
+                            <option value="Quyền riêng tư (Privacy)">Quyền riêng tư</option>
+                            <option value="Trách nhiệm (Accountability)">Trách nhiệm</option>
+                            <option value="Minh bạch (Transparency)">Minh bạch</option>
+                        </select>
+                    </div>
+
+                    <button id="analyze-impact-btn" class="w-full bg-secondary hover:bg-emerald-700 text-white font-semibold py-2 px-4 rounded-lg transition duration-300 shadow-md flex items-center justify-center">
+                        <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-white hidden" id="impact-loading-spinner" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                        </svg>
+                        <span id="impact-button-text">✨ Phân Tích Tình Huống</span>
+                    </button>
+                    
+                    <div id="impact-result-box" class="mt-4 p-4 border border-blue-300 bg-blue-50 rounded-lg text-blue-800 hidden">
+                        <p class="font-bold">Tình huống Đạo đức được tạo ra (MOCK):</p>
+                        <p id="impact-result-text" class="text-sm mt-1"></p>
+                    </div>
+                    <div id="impact-error-box" class="mt-4 p-3 border border-red-300 bg-red-50 rounded-lg text-red-800 hidden">
+                        <p class="font-bold">Lỗi:</p>
+                        <p id="impact-error-text" class="text-sm mt-1">Vui lòng chọn đầy đủ Ngành và Khái niệm Đạo đức.</p>
+                    </div>
+                </div>
+
+
+                <h3 class="text-xl font-bold text-gray-800 mb-4 border-l-4 border-secondary pl-3 mt-8">Thử thách mẫu: Phân tích Tình huống Đạo đức AI</h3>
+                <div id="scenarios" class="space-y-4">
+                    <!-- Scenario 1 -->
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-inner">
+                        <p class="font-semibold text-gray-800">Tình huống 1: Hệ thống AI nhận diện rác nhựa trên bãi biển qua camera và gửi dữ liệu lên đám mây để báo cho đội thu gom. Hình ảnh có thể chứa người.</p>
+                        <p class="mt-2 text-sm text-gray-600 transition-all duration-300">
+                            Khái niệm cần chú ý: <span class="font-bold text-secondary">Quyền riêng tư (Privacy)</span> - Vì AI thu thập và xử lý hình ảnh có thể chứa thông tin cá nhân (người, địa điểm).
+                        </p>
+                    </div>
+                    <!-- Scenario 2 -->
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-inner">
+                        <p class="font-semibold text-gray-800">Tình huống 2: Ứng dụng AI dự đoán lượng rác nhựa tiêu thụ hằng tháng của trường. Nếu dự đoán sai, kế hoạch tái chế bị rối loạn.</p>
+                        <p class="mt-2 text-sm text-gray-600 transition-all duration-300">
+                            Khái niệm cần chú ý: <span class="font-bold text-secondary">Trách nhiệm (Accountability)</span> - Cần xác định ai chịu trách nhiệm khi AI dự đoán sai: người thiết kế, người nhập dữ liệu hay người sử dụng.
+                        </p>
+                    </div>
+                    <!-- Scenario 3 -->
+                    <div class="bg-gray-50 p-4 rounded-lg shadow-inner">
+                        <p class="font-semibold text-gray-800">Tình huống 3: Chatbot AI khuyến khích học sinh giảm dùng nhựa nhưng lại ưu tiên gợi ý sản phẩm từ một thương hiệu duy nhất.</p>
+                        <p class="mt-2 text-sm text-gray-600 transition-all duration-300">
+                            Khái niệm cần chú ý: <span class="font-bold text-secondary">Công bằng (Fairness)</span> - AI không nên thiên vị hay quảng cáo một hãng cụ thể; cần đảm bảo thông tin khách quan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quiz/Reflect Section (Common) -->
+            <div class="mt-8 pt-6 border-t border-gray-200">
+                <h3 class="text-xl font-bold text-gray-800 mb-3">Suy ngẫm cuối bài</h3>
+                <div class="bg-blue-50 border-l-4 border-blue-500 text-blue-800 p-4 rounded-md">
+                    <p class="font-semibold mb-2">Câu hỏi:</p>
+                    <ul class="list-disc ml-5 space-y-2 text-sm">
+                        <li>Theo em, việc ghi chú AI thể hiện điều gì về thái độ học tập của người học?</li>
+                        <li>Nếu AI không được lập trình công bằng hoặc sử dụng thiếu trách nhiệm, điều gì có thể xảy ra với con người?</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabButtons = document.querySelectorAll('.tab-button');
+            const tabContents = document.querySelectorAll('.tab-content');
+
+            // Function to handle tab switching
+            const switchTab = (tabId) => {
+                // Hide all contents
+                tabContents.forEach(content => {
+                    content.style.display = 'none';
+                });
+
+                // Deactivate all buttons
+                tabButtons.forEach(button => {
+                    button.classList.remove('text-primary', 'border-primary');
+                    button.classList.add('text-gray-500', 'hover:text-gray-700', 'border-transparent');
+                });
+
+                // Show the selected content
+                const activeContent = document.getElementById(tabId);
+                if (activeContent) {
+                    activeContent.style.display = 'block';
+                }
+
+                // Activate the selected button
+                const activeButton = document.querySelector(`[data-tab="${tabId}"]`);
+                if (activeButton) {
+                    activeButton.classList.add('text-primary', 'border-primary');
+                    activeButton.classList.remove('text-gray-500', 'hover:text-gray-700', 'border-transparent');
+                }
+            };
+
+            // Add event listeners to buttons
+            tabButtons.forEach(button => {
+                button.addEventListener('click', (event) => {
+                    const tabId = event.currentTarget.getAttribute('data-tab');
+                    switchTab(tabId);
+                });
+            });
+
+            // Default to showing the first tab (Tiết 3)
+            switchTab('tab-3');
+
+            // --- LLM Feature 1: Citation Generator (MOCK IMPLEMENTATION) ---
+            const generateCitation = async () => {
+                const inputElement = document.getElementById('citation-input');
+                const resultBox = document.getElementById('citation-result-box');
+                const resultText = document.getElementById('citation-result-text');
+                const errorBox = document.getElementById('citation-error-box');
+                const button = document.getElementById('generate-citation-btn');
+                const buttonText = document.getElementById('citation-button-text');
+                const spinner = document.getElementById('citation-loading-spinner');
+
+                const userQuery = inputElement.value.trim().toLowerCase();
+
+                if (!userQuery) {
+                    inputElement.placeholder = "Vui lòng nhập vai trò của AI!";
+                    return;
+                }
+
+                // Reset UI
+                resultBox.classList.add('hidden');
+                errorBox.classList.add('hidden');
+                
+                // Loading state
+                button.disabled = true;
+                spinner.classList.remove('hidden');
+                buttonText.textContent = 'Đang xử lý (Giả lập)...';
+
+                // MOCK LOGIC based on keywords
+                let mockLevel = "Trung bình";
+                let mockCitation = "Tranh/thiết kế có sử dụng AI hỗ trợ chỉnh sửa và thêm chi tiết.";
+
+                if (userQuery.includes("ý tưởng") || userQuery.includes("chính tả") || userQuery.includes("gợi ý")) {
+                    mockLevel = "Thấp";
+                    mockCitation = "Có tham khảo gợi ý từ AI trong giai đoạn lên ý tưởng.";
+                } else if (userQuery.includes("tạo") || userQuery.includes("video") || userQuery.includes("nội dung chính")) {
+                    mockLevel = "Cao";
+                    mockCitation = "Sản phẩm (video/bài viết) được AI tạo ra, có chỉnh sửa của học sinh.";
+                }
+
+                // Simulate network latency (1-2 seconds)
+                await new Promise(resolve => setTimeout(resolve, 1500));
+
+                // Display MOCK result
+                const cleanText = `<span class="font-semibold text-primary">Mức độ tham gia:</span> ${mockLevel}<br><span class="font-semibold text-primary">Gợi ý Trích dẫn:</span> ${mockCitation}`;
+                
+                resultText.innerHTML = cleanText; 
+                resultBox.classList.remove('hidden');
+
+                // Reset button state
+                button.disabled = false;
+                spinner.classList.add('hidden');
+                buttonText.textContent = '✨ Gợi ý Cách Trích Dẫn AI';
+            };
+
+            // Hook up the button for Feature 1
+            const generateCitationBtn = document.getElementById('generate-citation-btn');
+            if (generateCitationBtn) {
+                generateCitationBtn.addEventListener('click', generateCitation);
+            }
+
+
+            // --- LLM Feature 2: Ethical Impact Analyzer (MOCK IMPLEMENTATION) ---
+            const mockScenarios = {
+                "Môi trường (Phát hiện và Thu gom Rác)": {
+                    "Công bằng (Fairness)": "Hệ thống AI chỉ nhận diện rác thải ở các khu vực giàu có, bỏ qua các bãi rác và khu vực ô nhiễm ở khu vực nghèo hơn. Điều này dẫn đến sự phân biệt đối xử trong công tác bảo vệ môi trường.",
+                    "Quyền riêng tư (Privacy)": "Robot thu gom rác tự động dùng camera để quay lại cảnh đổ rác. Dữ liệu này bị lưu trữ và có thể bị hacker truy cập để biết thói quen sinh hoạt và lượng rác của từng gia đình.",
+                    "Trách nhiệm (Accountability)": "AI dự đoán sai khu vực có rác nhựa lớn nhất, khiến đội thu gom bỏ lỡ. Cần xác định người lập trình hay người quản lý dữ liệu chịu trách nhiệm cho sự chậm trễ này.",
+                    "Minh bạch (Transparency)": "AI ra quyết định đóng cửa một khu vực biển để làm sạch rác mà không giải thích tại sao khu vực đó được chọn thay vì khu vực khác. Người dân không hiểu lý do và phản đối.",
+                },
+                "Sản xuất & Công nghiệp (Tái chế nhựa)": {
+                    "Công bằng (Fairness)": "Máy phân loại nhựa AI được huấn luyện chủ yếu trên rác thải từ thành phố lớn, nên nó không nhận diện được các loại nhựa tái chế phổ biến ở vùng nông thôn, làm giảm tỷ lệ tái chế ở khu vực này.",
+                    "Quyền riêng tư (Privacy)": "Hệ thống AI giám sát quy trình sản xuất và vô tình ghi lại các cuộc trò chuyện riêng tư của công nhân. Dữ liệu này bị dùng để đánh giá năng suất và kỷ luật nhân viên.",
+                    "Trách nhiệm (Accountability)": "Robot tái chế phân loại sai một lô nhựa thành chất độc hại, gây hư hỏng máy móc. Cần làm rõ lỗi này do phần mềm AI hay lỗi bảo trì của con người.",
+                    "Minh bạch (Transparency)": "Một nhà máy dùng AI để báo cáo tỷ lệ tái chế cao, nhưng công ty từ chối cung cấp dữ liệu chi tiết, khiến cộng đồng nghi ngờ về tính chính xác của báo cáo môi trường.",
+                },
+                "Giáo dục (Dạy học sinh tái chế)": {
+                    "Công bằng (Fairness)": "Chatbot dạy tái chế chỉ phản hồi tốt với các câu hỏi tiếng Anh, khiến các bạn học sinh chỉ nói tiếng Việt gặp khó khăn và cảm thấy bị bỏ rơi.",
+                    "Quyền riêng tư (Privacy)": "Một ứng dụng game AI dạy phân loại rác yêu cầu học sinh nhập tên thật, địa chỉ nhà để nhận 'điểm cộng' ảo, gây rủi ro lộ thông tin cá nhân trẻ em.",
+                    "Trách nhiệm (Accountability)": "Chatbot AI đưa ra hướng dẫn tái chế sai, khiến học sinh phân loại nhầm và làm hỏng cả lô vật liệu. Ai chịu trách nhiệm khi hướng dẫn của AI sai?",
+                    "Minh bạch (Transparency)": "Một bài kiểm tra về tái chế được chấm bởi AI, nhưng khi học sinh hỏi tại sao mình sai, AI chỉ đưa ra câu trả lời chung chung, không giải thích rõ lỗi sai là gì.",
+                },
+                "Bán lẻ & Dịch vụ (Sản phẩm thay thế nhựa)": {
+                    "Công bằng (Fairness)": "Hệ thống AI chỉ gợi ý sản phẩm thay thế nhựa cho khách hàng có thu nhập cao, bỏ qua các lựa chọn giá rẻ, thân thiện môi trường cho người nghèo.",
+                    "Quyền riêng tư (Privacy)": "Cửa hàng dùng AI để phân tích hành vi mua sắm của khách hàng, sau đó bán dữ liệu này cho các công ty quảng cáo mà không có sự đồng ý rõ ràng của khách hàng.",
+                    "Trách nhiệm (Accountability)": "AI gợi ý một sản phẩm thay thế nhựa kém chất lượng gây hại cho người dùng. Cửa hàng khẳng định lỗi do AI, nhưng ai là người phải bồi thường?",
+                    "Minh bạch (Transparency)": "Một cửa hàng dùng AI để hiển thị nhãn 'Thân thiện môi trường' cho sản phẩm nhưng không công bố tiêu chí AI dùng để đánh giá nhãn đó là gì.",
+                },
+                "Chính sách & Cộng đồng (Quản lý rác)": {
+                    "Công bằng (Fairness)": "AI đề xuất đặt các thùng rác thông minh chỉ ở khu vực trung tâm thành phố, khiến người dân ở vùng ven phải đi xa hơn, tạo ra sự bất tiện và không công bằng.",
+                    "Quyền riêng tư (Privacy)": "Hệ thống quản lý rác thông minh theo dõi thời gian và vị trí đổ rác của từng nhà, thông tin này bị rò rỉ và sử dụng để phạt người dân.",
+                    "Trách nhiệm (Accountability)": "AI chịu trách nhiệm điều phối xe chở rác nhưng liên tục gây tắc đường. Hội đồng thành phố cần xác định ai phải chịu trách nhiệm về giao thông bị ảnh hưởng.",
+                    "Minh bạch (Transparency)": "Chính quyền sử dụng một thuật toán AI để xác định mức phí thu gom rác nhưng từ chối công bố công thức tính toán, gây nghi ngờ trong cộng đồng.",
+                }
+            };
+
+            const analyzeImpact = async () => {
+                const industrySelect = document.getElementById('industry-select');
+                const conceptSelect = document.getElementById('concept-select');
+                const resultBox = document.getElementById('impact-result-box');
+                const resultText = document.getElementById('impact-result-text');
+                const errorBox = document.getElementById('impact-error-box');
+                const button = document.getElementById('analyze-impact-btn');
+                const buttonText = document.getElementById('impact-button-text');
+                const spinner = document.getElementById('impact-loading-spinner');
+
+                const industry = industrySelect.value;
+                const concept = conceptSelect.value;
+
+                if (!industry || !concept) {
+                    errorBox.classList.remove('hidden');
+                    document.getElementById('impact-error-text').textContent = "Vui lòng chọn đầy đủ Ngành và Khái niệm Đạo đức.";
+                    resultBox.classList.add('hidden');
+                    return;
+                }
+
+                // Reset UI
+                resultBox.classList.add('hidden');
+                errorBox.classList.add('hidden');
+                
+                // Loading state
+                button.disabled = true;
+                spinner.classList.remove('hidden');
+                buttonText.textContent = 'Đang phân tích (Giả lập)...';
+
+                // MOCK LOGIC: Retrieve predefined scenario
+                let generatedText = mockScenarios[industry]?.[concept] || "Không tìm thấy tình huống giả lập cho sự kết hợp này.";
+                
+                // Simulate network latency (1-2 seconds)
+                await new Promise(resolve => setTimeout(resolve, 1500));
+
+                // Display MOCK result
+                resultText.textContent = generatedText.trim();
+                resultBox.classList.remove('hidden');
+
+                // Reset button state
+                button.disabled = false;
+                spinner.classList.add('hidden');
+                buttonText.textContent = '✨ Phân Tích Tình Huống';
+            };
+
+            // Hook up the button for Feature 2
+            const analyzeImpactBtn = document.getElementById('analyze-impact-btn');
+            if (analyzeImpactBtn) {
+                analyzeImpactBtn.addEventListener('click', analyzeImpact);
+            }
+        });
+    </script>
+</body>
+</html>
